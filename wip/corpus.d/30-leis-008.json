@@ -1,0 +1,600 @@
+{
+ "country": {
+  "code": "BR-RJ-BARRA-MANSA",
+  "name": "Barra Mansa",
+  "slug": "brazil-barra-mansa-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Barra Mansa (SAPL)",
+   "email": "sapl@barramansa.rj.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Barra Mansa, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.barramansa.rj.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Barra Mansa, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Barra Mansa, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.barramansa.rj.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "11 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2021-04925": {
+   "label": "Lei nº 4.925, de 15 de junho de 2021",
+   "title": "Altera a redação do Art.1º e Art. 2º da Lei 3843 de 02 de outubro de 2009.",
+   "kind": "law",
+   "enacted": "2021-06-15",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/79",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-04924": {
+   "label": "Lei nº 4.924, de 15 de junho de 2021",
+   "title": "Dispõe sobre a vedação a nomeação e contratação de pessoas que maltratarem animais no âmbito da Administração Pública Municipal Direta e Indireta e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-06-15",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/78",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-04923": {
+   "label": "Lei nº 4.923, de 15 de junho de 2021",
+   "title": "Institui a obrigatoriedade da realização de Audiência Pública Quadrimestral da Educação Pública de Barra Mansa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-06-15",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/77",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-04922": {
+   "label": "Lei nº 4.922, de 15 de junho de 2021",
+   "title": "Estabelece como atividade essencial à população, o funcionamento de igrejas e templos religiosos em períodos de calamidade pública no âmbito do Município de Barra Mansa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-06-15",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/76",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-04921": {
+   "label": "Lei nº 4.921, de 15 de junho de 2021",
+   "title": "Institui a bicicleta como modal de transporte regular em Barra Mansa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-06-15",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/75",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-04919": {
+   "label": "Lei nº 4.919, de 15 de junho de 2021",
+   "title": "Institui no âmbito Municipal de Barra Mansa a utilização de leitos públicos hospitalares da rede municipal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-06-15",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/73",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-04918": {
+   "label": "Lei nº 4.918, de 15 de junho de 2021",
+   "title": "Acrescenta os parágrafos 1º,2º,3º e 4º ao art.2º da Lei nº4110, de 13 de Agosto de 2013 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-06-15",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/72",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-04917": {
+   "label": "Lei nº 4.917, de 15 de junho de 2021",
+   "title": "Proíbe inauguração de obras públicas inacabadas ou que não possam ser usufruídas de imediato pela população no Município de Barra Mansa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-06-15",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/71",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-04916": {
+   "label": "Lei nº 4.916, de 15 de junho de 2021",
+   "title": "Dispõe sobre a divulgação do portal transparência da destinação de valores de multas de transito para cada área destinada.",
+   "kind": "law",
+   "enacted": "2021-06-15",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/70",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-04914": {
+   "label": "Lei nº 4.914, de 15 de junho de 2021",
+   "title": "Dispõe sobre a equiparação dos motoristas de ambulâncias e similares, as profissionais de saúde.",
+   "kind": "law",
+   "enacted": "2021-06-15",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/68",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-04913": {
+   "label": "Lei nº 4.913, de 15 de junho de 2021",
+   "title": "Altera o caput do art.2º da Lei Municipal nº 4616 de 10 de Fevereiro de 2017 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-06-15",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/67",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2021-04925",
+   "short": "Lei 4925/2021",
+   "title": "Lei nº 4.925, de 15 de junho de 2021",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/79",
+   "first_law": "lei-2021-04925",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2021/79/lei_no__4.925____de__15___de___junho___de__2021..pdf",
+     "sha256": "ebad700747d3edc55fab893d07dc6e791b990724c1ab5d65c1a4eb1ce6aa7dfc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.925 ,DE 15 DE JUNHO DE 2021.\nEmenta: Altera a redação do Art. 1º e Art. 2º da Lei 3.843 de 02 de Outubro de 2009.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Art. 1º da Lei nº 3.843 de 02 de outubro de 2009 passa a vigorar com a seguinte redação.\nArt. 1º - \"Fica proibida a liberação de autorização ou permissão para veículos automotivos com amis de 15 (quinze) anos de uso, para o serviço de veículos escolares no Município, mesmo que satisfeitas as demais exigências legais, exceto aqueles que porventura já estejam em circulação.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Art. 2º da Lei nº 3.843 de 02 de outubro de 2009 passa a vigorar com a seguinte redação.\nArt. 2º - \"Aos veículos em circulação, que tenham mais de 15 (quinze) anos de uso, poderá ser expedida autorização ou permissão, desde que a vistoria realizada pelo Órgão Competente da Prefeitura Municipal ou empresa designada, conclua pela sua condição operacional.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Revogada as disposições em contrario, esta Lei entra em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 15 DE JUNHO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.925, de 15 de junho de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-04924",
+   "short": "Lei 4924/2021",
+   "title": "Lei nº 4.924, de 15 de junho de 2021",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/78",
+   "first_law": "lei-2021-04924",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2021/78/lei_no__4.924____de__15___de___junho___de__2021..pdf",
+     "sha256": "e8cea27520dd891190c049367aef97fa2402a30344a9b65420f6459206351a15",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.924 ,DE 15 DE JUNHO DE 2021.\nEmenda: Dispõe sobre a vedação a nomeação e contratação de pessoas que maltratarem animais no âmbito da administração pública municipal direta e dá outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica vedada a nomeação, e contratação no âmbito da Administração Pública direta e indireta no Município de Barra Mansa, para todos os cargos em comissão bem como de contrato de trabalho, e de concurso público, de pessoas que tiverem sido rés, ou condenadas, por maltratarem animais domésticos e silvestres, nas seguintes modalidades:\nI - Envenenamento, abatimento, tortura, furto, roubo, e mutilação de animais domésticos e silvestres.\nParágrafo único - O abate de animais para consumo humano deverá ser realizado sem o emprego de meios cruéis e anti-higiênicos e apenas de animais da propriedade do abatedouro ou matadouro, ou de propriedade de quem o contrate. Não observadas as diretrizes deste parágrafo, configura-se infração tipificada no inciso I, do caput deste artigo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - As vedações dispostas no Artigo 1º desta lei, observa-se também com relação a sociedades empresárias, as quais não poderão celebrar contrato com administração pública direta ou indireta se tiverem sócios proprietários que tenham praticados os maus-tratos aos animais elencados no mencionado Artigo 1º desta Lei..\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Revogam-se todas as disposições em contrário esta leio entra em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 15 DE JUNHO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.924, de 15 de junho de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-04923",
+   "short": "Lei 4923/2021",
+   "title": "Lei nº 4.923, de 15 de junho de 2021",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/77",
+   "first_law": "lei-2021-04923",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2021/77/lei_no__4.923____de__15___de___junho___de__2021..pdf",
+     "sha256": "150a2e6907bd7dcb4f980d9cf13f59c45a844dd8d5f9617fb93c0949d4783260",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.923 ,DE 15 DE JUNHO DE 2021.\nEmenta: Institui a obrigatoriedade da realização de audiência pública quadrimestral da Educação Pública de Barra Mansa e da outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Poder Executivo Municipal, através do setor competente, fica obrigado a prestar contas em Audiência Pública na Câmara Municipal de Barra Mansa, no mínimo uma vez por quadrimestre, a qual deverá informar detalhamento sobre:\nI - A situação do Ensino Público Municipal;\nII - A infraestrutura das escolas da rede pública municipal;\nIII - Os recursos recebidos e gastos na educação pública municipal;\nIV - Demais esclarecimentos relacionados a educação pública municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Revogam-se todas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 15 DE JUNHO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.923, de 15 de junho de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-04922",
+   "short": "Lei 4922/2021",
+   "title": "Lei nº 4.922, de 15 de junho de 2021",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/76",
+   "first_law": "lei-2021-04922",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2021/76/lei_no__4.922____de__15___de___junho___de__2021..pdf",
+     "sha256": "a682ec5da556ddf0bcc12e16405bcdc46c251df52003cae5ecf60f570644e197",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.922 ,DE 15 DE JUNHO DE 2021.\nEmenta: Estabelece como atividade essencial à população, o funcionamento de igrejas e templos religiosos em períodos de calamidade pública no âmbito do município de Barra Mansa e dá outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei estabelece que as igrejas e templos religiosos de qualquer culto, funcionem como Serviços de Atividade Essencial à população em períodos de Calamidade Pública no Município de Barra Mansa.\nParágrafo Único - Fica vedado a determinação do fechamento de Igrejas e Templos Religiosos em quaisquer período que seja declarado calamidade pública municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para funcionamento dessas Igrejas e Templos durante períodos declarados de Calamidade Pública;\nI - Todas as atividades deverão ser realizadas com limitações de números de pessoas, baseando-se com a gravidade da situação exposta fundamentada por autoridades competentes;\nII - Todas as atividades de atendimento poderão ser mantidas nesses locais, desde que não leve risco eminente a fiéis e demais membros destas entidades;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - O Poder Executivo regulamentará está Lei, no que couber, no prazo de 05 dias, contados da data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação, revogada as disposições em contrário.\nCÂMARA MUNICIPAL DE BARRA MANSA, 15 DE JUNHO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.922, de 15 de junho de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-04921",
+   "short": "Lei 4921/2021",
+   "title": "Lei nº 4.921, de 15 de junho de 2021",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/75",
+   "first_law": "lei-2021-04921",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2021/75/lei_no__4.921____de__15___de___junho___de__2021..pdf",
+     "sha256": "b87d14e056ecb9e97848d00ac1ef72ee20e950a122507b5a3a80fa43059214c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.921 ,DE 15 DE JUNHO DE 2021.\nEmenta: Institui a bicicleta como modal de transporte regular em Barra Mansa, e dá outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica considerado como modal de transporte regular em Barra Mansa, a bicicleta, em modelo funcional, integrando-a com os demais meios de transportes da cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Terão espaços reservados para bicicletas, na forma de bicicletários e/ou estacionamentos:\nI - Terminais de transportes coletivos;\nII - Prédios públicos da administração direta e autárquica;\nIII - Estabelecimentos de ensino;\nIV - Complexos e áreas comerciais, shopping centers, supermercados, mercados populares, drogarias mega-stores, super atacados;\nV - Praças e parques públicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - As campanhas educativas, objetivando o uso da bicicleta, serão feitas através da legislação correspondente e do Código Nacional de Trânsito.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A abertura de novas avenidas e ruas, de acesso principal, deverão trazer uma ciclovia ou ciclo-faixa, para os efeitos desta lei.\nParágrafo Único - A reforma e readequação viária, deverá contemplar, sempre que possível, a implantação de ciclovia ou ciclo-faixa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A presente Lei será regulamentada pelo Poder Executivo, no prazo de 180 dias, a contar de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Revogadas as disposições em contrário, esta lei entra em vigor, na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 15 DE JUNHO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.921, de 15 de junho de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-04919",
+   "short": "Lei 4919/2021",
+   "title": "Lei nº 4.919, de 15 de junho de 2021",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/73",
+   "first_law": "lei-2021-04919",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2021/73/lei_no__4.919____de__15___de___junho___de__2021.pdf",
+     "sha256": "183de93ada791b11129a50d617e741ab8fd994bfeab63bf1c42a755c5b50a2d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.919 ,DE 15 DE JUNHO DE 2021.\nEmenta: Institui no âmbito Municipal de Barra Mansa a utilização de leitos públicos hospitalares da rede municipal e dá outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Art.1o",
+       "kind": "article",
+       "text": "Art.1o - Os leitos das unidades hospitalares do Município de Barra Mansa, destinados para a internação de pacientes com Síndrome Respiratória Aguda Grave ou com suspeita ou diagnóstico de Covid-19 serão destinados, exclusivamente, para moradores do Município de Barra Mansa.\nParágrafo Único - Para comprovação de residência no Município poderão ser utilizados o cartão do SUS, comprovantes de residência dos fornecedores concessionários de serviços, título de eleitor, ou outro documento oficial que comprove a residência no Município.\n"
+      },
+      "art-0002": {
+       "label": "Art.2o",
+       "kind": "article",
+       "text": "Art.2o - Entende-se por leitos da rede Hospitalar Municipal os leitos das unidades Hospital da Mulher, Santa Casa - leitos do SUS, UPA da região Leste e UPA Centro.\n"
+      },
+      "art-0003": {
+       "label": "Art.3o",
+       "kind": "article",
+       "text": "Art.3o - A Secretaria Municipal da Saúde deverá implantar, por portaria, protocolo para prioridade e utilização nos leitos públicos de tratamento intensivo destinados a pacientes com Síndrome Respiratória Aguda Grave ou com suspeita ou diagnóstico de Covid-19. Quando a utilização por esses leitos for superior à sua disponibilidade, devendo ser baseado nos recentes protocolos da OMS - Organização Mundial da Saúde e técnicas desta natureza.\n"
+      },
+      "art-0004": {
+       "label": "Art.4o",
+       "kind": "article",
+       "text": "Art.4o - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCÂMARA MUNICIPAL DE BARRA MANSA, 15 DE JUNHO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.919, de 15 de junho de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-04918",
+   "short": "Lei 4918/2021",
+   "title": "Lei nº 4.918, de 15 de junho de 2021",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/72",
+   "first_law": "lei-2021-04918",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2021/72/lei_no__4.918____de__15___de___junho___de__2021..pdf",
+     "sha256": "1b82dd45915140b02efe76681d71c3f80bdb3c046c7a27990e2d896caa3f2efe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.918 ,DE 15 DE JUNHO DE 2021.\nEmenta: Acrescenta os parágrafos 1°, 2°, 3° e 4° ao Art. 2° da Lei n°4110, de 13 de Agosto de 2013 e dá outras providencias.\"\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica acrescentado, ao art. 2° da Lei n° 4110 de 13 de Agosto de 2013, os parágrafos 1°, 2°, 3° e 4º com a seguinte redação.\n\"Art. 2º (...)\n§ 1° - As cópias dos documentos pessoais necessários para o fornecimento do Cartão de Identificação do Veiculo serão entregues uma Única vez pelo requerente e arquivada no setor responsável para ser utilizado na renovação do mesmo, salvo em caso de alteração de dados.\n§ 2° - O Cartão de Identificação de veículo dará direito as vagas reservadas em estacionamentos existentes nos logradouros públicos, terá a validade de 7 (sete) anos.\n§ 3° - O Cartão de Identificação de Veículos será entregue ao requerente no prazo máximo de 30 (trinta) dias depois de solicitado.\n§ 4° - O Cartão de Identificação de Veículos poderá ter 3 (três) veículos registrados, quando comprovado a propriedade dos veículos.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Revogam-se todas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 15 DE JUNHO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.918, de 15 de junho de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-04917",
+   "short": "Lei 4917/2021",
+   "title": "Lei nº 4.917, de 15 de junho de 2021",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/71",
+   "first_law": "lei-2021-04917",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2021/71/lei_no__4.917____de__15___de___junho___de__2021..pdf",
+     "sha256": "d171277e144a624bbc7cdc441a199ff49e1bfb11f1dc738297ca42082340b50e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.917 ,DE 15 DE JUNHO DE 2021.\nEmenta: Proíbe inauguração de obras públicas inacabadas ou que não possam ser usufruídas de imediato pela população no Município de Barra Mansa e dá outras providências..\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Qualquer cerimonial de inauguração e entrega de obra e equipamento público municipal somente poderá ser realizado se estiver concluído, e possa ser usufruído de imediato pela população.\n§1º - Para os fins desta lei, obra pública municipal é toda construção, reforma e ampliação custeada, total ou parcialmente, pelo Poder Público Municipal.\n§2º - Para os fins desta lei, equipamento público municipal, são maquinas automáticas ou não veículos, e congêneres de uso comum do povo.\n§3º - O cerimonial de inauguração de ala, setor, parte de obra, ou equipamento, é permitido, desde que estejam prontos para imediato uso da população, e que expressamente haja nos convites e na solenidade, a informação que é entregue somente o usufruto do determinado setor.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Consideram-se obras impossibilitadas de atender a população de imediato as:\nI - Inacabadas: aquelas que não estejam aptas a entrarem em funcionamento por não preencherem as exigências legais;e.\nII - Não possam ser usufruídas de imediato pela população: aquelas que, embora concluídas, possuam pendências para atender à população, como ausência do número mínimo de profissionais para prestação do serviço, falta de material de uso cotidiano indispensável ou equipamento imprescindível ao atendimento dos cidadãos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - À realização de cerimonial de inauguração ou entrega de benfeitoria, por parte do Poder Executivo Municipal, deverão ser convidadas a fazer parte do dispositivo de honra, ou palanque, além das autoridades do poder executivo e legislativo municipal os familiares do nome homenageado na obra, ou equipamento público, quando presentes no evento, salvo por impedimento legal, ou quando as condições de segurança, impedirem o comparecimento dos supracitados.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Revogam-se todas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 15 DE JUNHO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.917, de 15 de junho de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-04916",
+   "short": "Lei 4916/2021",
+   "title": "Lei nº 4.916, de 15 de junho de 2021",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/70",
+   "first_law": "lei-2021-04916",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2021/70/lei_no__4.916____de__15___de___junho___de__2021..pdf",
+     "sha256": "bf7854eef18cf0d0031dbfa772125fce1aa0905e9be2e9e8f701ac9d04f0c05f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.916 ,DE 15 DE JUNHO DE 2021.\nEmenta: \"Dispõe sobre a divulgação, no Portal da Transparência, da destinação de valores de multas de trânsito para cada área beneficiada\".\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Poder Executivo deverá divulgar, mensalmente, no Portal da Transparência do Município de Barra Mansa, a destinação de todo o valor arrecadado com multas de trânsito aplicadas nas vias públicas deste Município.\nParágrafo Único - A informação a ser divulgada deverá conter o órgão beneficiado para receber o recurso conforme determina o art. 320 do Código de Trânsito Brasileiro, o valor destinado a esta categoria e a porcentagem repassada com base no total arrecadado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Revogam-se todas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 15 DE JUNHO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.916, de 15 de junho de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-04914",
+   "short": "Lei 4914/2021",
+   "title": "Lei nº 4.914, de 15 de junho de 2021",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/68",
+   "first_law": "lei-2021-04914",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2021/68/lei_no__4.914____de__15___de___junho___de__2021.pdf",
+     "sha256": "83242238927eb93b7cfacac4123b6b7f239175c17d50ad39e580bcc6a1e4b2ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.914 ,DE 15 DE JUNHO DE 2021.\nEmenta: Dispões sobre a equiparação dos motoristas de ambulâncias e similares, as profissionais de saúde.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei dispõe sobre a regulamentação e enquadramento da atividade do profissional condutor de ambulâncias na área de saúde no âmbito do Município de Barra Mansa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O condutor de ambulância é todo o profissional responsável pelo transporte de urgência e emergência; transporte ambulatorial, e/ou transporte de pacientes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para todos os efeitos legais, os condutores de ambulância na área de saúde, serão equiparados e classificados pelo Poder Público Municipal, como profissionais da saúde, ressalvadas suas especificidades.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Os condutores de ambulância na área da saúde, gozaram dos mesmos direitos dos demais profissionais da saúde, ressalvados as suas peculiaridades:\nI - Terão jornada de trabalho com carga horária máxima de 30 (trinta) horas semanais, podendo realizar hora extra;\nII - Os condutores de ambulância na área da saúde deverão ter formação preparatória para a realização de suas funções;\nIII - O empregador público ou privado, deverá fornecer aos condutores, todos os materiais e equipamentos de proteção individual: limpos, adequados ao uso, e na quantidade suficiente que o seu labor exigir;\nIV - Os condutores de ambulância na área da saúde, deverão ser tratados, com respeito e dignidade, por parte de seus empregadores e colegas, gozando de respeito.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Revogam-se todas as disposições em contrario, este decreto legislativo entra em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 15 DE JUNHO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.914, de 15 de junho de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-04913",
+   "short": "Lei 4913/2021",
+   "title": "Lei nº 4.913, de 15 de junho de 2021",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/67",
+   "first_law": "lei-2021-04913",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-15",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2021/67/lei_no__4.913____de__15___de___junho___de__2021..pdf",
+     "sha256": "e7c70ad3465d4d190b3077d09041ee8c998f6f20723d994567d14f011befc7cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.913 ,DE 15 DE JUNHO DE 2021.\nEmenta: Altera o caput do Art.. 2º da Lei Municipal Nº 4.616 de 10 de Fevereiro de 2017 e dá outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O caput do art. 2º da Lei Municipal nº 4.616 de 10 de fevereiro de 2017 passa a vigorar com a seguinte redação:\n\"Art. 2º - O FEPM tem por finalidade receber os recursos financeiros destinados ao rateio dos honorários advocatícios, oriundos de sucumbência, arbitramento ou acordo, dívida ativa, honorários administrativos (no patamar de 10%), do Procurador Geral, Subprocurador Geral e Procuradores de carreira do Município afetos à Administração Direta, indireta, autárquica e fundacional, os quais pertencem a estes, sem prejuízos de seus vencimentos e demais vantagens, e que estejam lotados e ocupando o cargo de Procurador do Município, Procurador Geral e Subprocurador Geral do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCÂMARA MUNICIPAL DE BARRA MANSA, 15 DE JUNHO DE 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.913, de 15 de junho de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

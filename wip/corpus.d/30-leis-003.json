@@ -1,0 +1,592 @@
+{
+ "country": {
+  "code": "BR-RJ-BARRA-MANSA",
+  "name": "Barra Mansa",
+  "slug": "brazil-barra-mansa-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Barra Mansa (SAPL)",
+   "email": "sapl@barramansa.rj.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Barra Mansa, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.barramansa.rj.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Barra Mansa, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Barra Mansa, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.barramansa.rj.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "9 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-06066": {
+   "label": "Lei nº 6.066, de 27 de dezembro de 2024",
+   "title": "Institui a Campanha sobre a prevenção, o diagnóstico e o tratamento da depressão, transtornos de ansiedade e de pânico.",
+   "kind": "law",
+   "enacted": "2024-12-27",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5249",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06065": {
+   "label": "Lei nº 6.065, de 27 de dezembro de 2024",
+   "title": "Cria o Projeto \"Templo Legal\" que estabelece requisitos para a regularização e funcionamento de templos religiosos de qualquer culto.",
+   "kind": "law",
+   "enacted": "2024-12-27",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5250",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06064": {
+   "label": "Lei nº 6.064, de 27 de dezembro de 2024",
+   "title": "Dispõe sobre a instituição, no âmbito do Calendário Oficial de Datas Comemorativas no Município de Barra Mansa, do \"Dia Municipal do Imigrante Italiano\", em homenagem aos imigrantes italianos.",
+   "kind": "law",
+   "enacted": "2024-12-27",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5251",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06063": {
+   "label": "Lei nº 6.063, de 27 de dezembro de 2024",
+   "title": "Institui desconto no valor da tarifa mínima mensal do serviço de água e esgoto do SAAE, quando houver falta de abastecimento.",
+   "kind": "law",
+   "enacted": "2024-12-27",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5252",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06060": {
+   "label": "Lei nº 6.060, de 27 de dezembro de 2024",
+   "title": "Dispõe sobre a criação do \"Programa de Incentivo à Doação de Cabelos para Pessoas em Tratamento de Câncer\" no Município de Barra Mansa.",
+   "kind": "law",
+   "enacted": "2024-12-27",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5255",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06057": {
+   "label": "Lei nº 6.057, de 27 de dezembro de 2024",
+   "title": "Dispõe sobre a criação do Projeto Empresa Amiga do CRAS (Centro de Referência de Assistência Social) e do CREAS (Centro de Referência Especializado de Assistência Social) no município de Barra Mansa.",
+   "kind": "law",
+   "enacted": "2024-12-27",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5258",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06056": {
+   "label": "Lei nº 6.056, de 27 de dezembro de 2024",
+   "title": "Institui o Programa Desperdício Zero e o Selo Estabelecimento Contra o Desperdício.",
+   "kind": "law",
+   "enacted": "2024-12-27",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5259",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06055": {
+   "label": "Lei nº 6.055, de 27 de dezembro de 2024",
+   "title": "Estabelece a capacitação em língua Brasileira de Sinais- Libras- como critério de desempate para concursos públicos e processos seletivos simplificados no âmbito do Município de Barra Mansa.",
+   "kind": "law",
+   "enacted": "2024-12-27",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5260",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06054": {
+   "label": "Lei nº 6.054, de 27 de dezembro de 2024",
+   "title": "Torna obrigatória a prestação de socorro aos animais atropelados pelo atropelador no âmbito do Município de Barra Mansa, na forma que menciona.",
+   "kind": "law",
+   "enacted": "2024-12-27",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5261",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-06066",
+   "short": "Lei 6066/2024",
+   "title": "Lei nº 6.066, de 27 de dezembro de 2024",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5249",
+   "first_law": "lei-2024-06066",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-27",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2024/5249/lei_no_____6.066_de__27_de_dezembro_de__2024.pdf",
+     "sha256": "0330ce8ca883d8711c0253fc14e7d604460ee334740413c5350f84b85a2a443b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.066, DE 27 DE DEZEMBRO DE 2024.\nEmenta: Institui a Campanha sobre a prevenção, o diagnóstico e o tratamento da depressão, transtornos de ansiedade e de pânico.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituída a Campanha Permanente sobre a prevenção, o diagnóstico e o tratamento da depressão, transtornos de ansiedade e de pânico no Sistema Único de Saúde - SUS - do município.\nParágrafo único - A campanha, de que trata o caput, compreende a realização de ações de educação em saúde que visem divulgar informações sobre:\nI - as causas, os sintomas e as formas de prevenção da depressão e dos transtornos a que se refere esta lei;\nII - o acesso ao diagnóstico precoce da depressão, transtornos de ansiedade e de pânico no SUS do município;\nIII - os tratamentos disponíveis no SUS do município para a depressão e os transtornos a que se refere esta lei;\nIV - o combate ao preconceito e à discriminação contra as pessoas com depressão, transtornos de ansiedade e de pânico.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta lei entra em vigor na data de sua publicação.\nPREFEITURA MUNICIPAL DE BARRA MANSA, 27 DE DEZEMBRO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.066, de 27 de dezembro de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06065",
+   "short": "Lei 6065/2024",
+   "title": "Lei nº 6.065, de 27 de dezembro de 2024",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5250",
+   "first_law": "lei-2024-06065",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-27",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2024/5250/lei_no_____6.065_de__27_de_dezembro_de__2024.pdf",
+     "sha256": "122e19820a24f6807045234d005d94a21e15dc39a2afa35dcda80d489584b452",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.065, DE 27 DE DEZEMBRO DE 2024.\nEmenta: Cria o Projeto \"Templo Legal\" que estabelece requisitos para a regularização e funcionamento de Templos Religiosos de qualquer culto.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Institui no âmbito municipal da cidade de Barra Mansa, o projeto Templo Legal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Projeto \"Templo Legal\" visa a concessão de alvará de funcionamento autorizativo a templos religiosos em edificações de até 900 metros quadrados e com lotação máxima de até 100 pessoas e que estejam em funcionamento comprovado até a data da publicação desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A comprovação de funcionamento de que trata art.1° será efetuada através de meios documentais, tais como licenças, certificados, comprovantes de pagamento emitidos por órgãos públicos competentes ou por empresas concessionárias de serviços públicos em nome da instituição religiosa, cuja apresentação caberá à instituição religiosa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Será exigida para a devida regularização em face do local de funcionamento aos templos religiosos:\nI - declaração que conste por atestado técnico, assinatura do profissional com carimbo e firma reconhecida em cartório, as condições estruturais, de estabilidade, bem como capacidade máxima de lotação.\nII - guia de IPTU, se houver;\nIII - CNPJ da instituição religiosa;\nIV - Ata e Estatuto devidamente registrado em Cartório;\nV - documento de identificação do responsável legal, juntamente com cópia da Ata vigente.\nVI - previsão de acessibilidade;\nVII - instalações sanitárias individualizadas.\nParagrafo Único - Fica autorizado o funcionamento de templos religiosos em lojas comerciais e espaços afins, devidamente adaptados para reuniões de culto, desde que observados os critérios estabelecidos nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Não poderão ser regularizadas as edificações situadas:\nI- em logradouros com proibição para este tipo de edificação e atividade;\nII - em áreas de risco, assim definidas pelo órgão técnico municipal.\nParagrafo único - Nas áreas de posse, o Poder Executivo concederá alvará autorizativo de funcionamento a templos religiosos, caso não haja impedimentos legais.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Os templos religiosos de que trata a presente Lei deverão observar níveis de emissão sonora compatíveis com a legislação em vigor.\nParágrafo único - O responsável pela instituição religiosa emitirá declaração de concordância sobre emissão sonora dentro dos limites legais.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - O interessado na regularização fará o requerimento junto ao órgão competente designado pelo Poder Executivo, juntando ao mesmo a documentação exigida por esta Lei.\n§1º - O Poder Executivo emitirá parecer no prazo de até 72 (setenta e duas) horas contados da data do protocolo de requerimento com a consequente expedição do alvará diferenciado ou notificação para que o requerente cumpra em até 90 dias as exigências que se fizerem necessárias para atendimento do requerimento.\n§2º - Cumprida as exigências do artigo 4º, inciso I, e havendo necessidade de regularização de obra, o requerente deverá providenciar, informando ao órgão competente o andamento e prazos de conclusão da mesma, sob pena de não o fazendo ter suspenso o alvará diferenciado.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - No alvará emitido pelo poder público por força desta Lei, constará a frase \"PROJETO TEMPLO LEGAL\", seguido do número de identificação desta Lei, de forma legível e destacada.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - O Poder Executivo regulamentará a presente Lei, no prazo de 60 dias da data de sua publicação.\nParágrafo único - Não será cobrado taxa de emissão do alvará diferenciado de que trata a presente Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - As despesas para a regularização do imóvel, para enquadramento e atendimento das exigências desta Lei serão de responsabilidade única do requerente.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Esta Lei entra em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 27 DE DEZEMBRO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.065, de 27 de dezembro de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06064",
+   "short": "Lei 6064/2024",
+   "title": "Lei nº 6.064, de 27 de dezembro de 2024",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5251",
+   "first_law": "lei-2024-06064",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-27",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2024/5251/lei_no_____6.064_de__27_de_dezembro_de__2024.pdf",
+     "sha256": "49f56b1d42778a7a51e1a1cb73238301c712f94b38e5705c1679141409a699b6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.064, DE 27 DE DEZEMBRO DE 2024.\nEmenta: Dispõe sobre a instituição, no âmbito do Calendário Oficial de Datas Comemorativas no Município de Barra Mansa, do \"Dia Municipal do Imigrante Italiano\", em homenagem aos imigrantes italianos.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído, no Calendário Oficial de Datas Comemorativas do Município de Barra Mansa, o \"Dia Municipal do Imigrante Italiano\" que será comemorado, anualmente, no dia 21 (vinte e um) do mês de fevereiro.\nParágrafo único - O referido dia será incluído no Calendário Oficial do Município, sendo uma data marcada para realização de eventos com a finalidade de valorizar e divulgar a importância dos imigrantes italianos para o município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica incluído, no Calendário Oficial de Datas Comemorativas do Município de Barra Mansa, a seguinte data:\nI - Dia 21 (vinte e um) de fevereiro, o Dia da Imigração Italiana no Brasil.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Poder Executivo do Município de Barra Mansa, em conjunto com o Poder Legislativo, deverá realizar ações de divulgação da importância histórica e social da data citada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCÂMARA MUNICIPAL DE BARRA MANSA, 27 DE DEZEMBRO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.064, de 27 de dezembro de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06063",
+   "short": "Lei 6063/2024",
+   "title": "Lei nº 6.063, de 27 de dezembro de 2024",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5252",
+   "first_law": "lei-2024-06063",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-27",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2024/5252/lei_no_____6.063_de__27_de_dezembro_de__2024.pdf",
+     "sha256": "39a382c69e27c203f60285bfb4fe2e9b70a59050d2d522507524120a27757cac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.063, DE 27 DE DEZEMBRO DE 2024.\nEmenta: Institui desconto no valor da tarifa mínima mensal do serviço de água e esgoto, quando houver falta de abastecimento.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído desconto no valor da tarifa mensal do serviço de água e esgoto, quando houver falta de abastecimento.\nParágrafo único - Entende-se por falta de abastecimento a interrupção do fornecimento de água por mais de 24 horas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O consumidor do serviço de água e esgoto, no Município de Barra Mansa, terá direito a 1/30 (um trinta avos) de desconto, sobre o valor da tarifa mínima mensal do serviço, por dia de falta de fornecimento de água.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Não poderá ser efetuada cobrança de débito pelo serviço, referido no caput, enquanto não solucionada a falta de fornecimento e lançado, em fatura, o valor do desconto que o consumidor tem direito.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta lei entra em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 27 DE DEZEMBRO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.063, de 27 de dezembro de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06060",
+   "short": "Lei 6060/2024",
+   "title": "Lei nº 6.060, de 27 de dezembro de 2024",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5255",
+   "first_law": "lei-2024-06060",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-27",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2024/5255/lei_no_____6.060_de__27_de_dezembro_de__2024.pdf",
+     "sha256": "2c089e1e59a14c3f973aa4f2d13111d1fee4a2b6c9b73428e3b669c1e6d0b192",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.060, DE 27 DE DEZEMBRO DE 2024.\nEmenta: Dispõe sobre a criação do \"Programa de Incentivo à Doação de Cabelos para Pessoas em Tratamento de Câncer\" no Município de Barra Mansa.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído o Programa de Incentivo à Doação de Cabelos para Pessoas em Tratamento de Câncer no Município de Barra Mansa.\nParágrafo único - O programa, referido no caput deste artigo, tem a finalidade de sensibilizar as pessoas com relação à doação de cabelos, para que organizações não governamentais (ONGs), e demais entidades representativas sem fins lucrativos, produzam próteses capilares, que serão distribuídas gratuitamente a pessoas carentes ou de baixa renda em tratamento contra o câncer.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - São objetivos do programa instituído por esta lei:\nI - Promover solidariedade com o próximo;\nII - Enaltecer a importância de um gesto altruísta em meio à dor provocada pelo câncer; e\nIII - Recuperar a autoestima dos pacientes em tratamento contra o câncer.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O programa, instituído por esta lei, poderá ser desenvolvido e difundido por entidades representativas, ONGs e demais colaboradores, por meio de ações, eventos, projetos, divulgações e demais atividades voltadas à conscientização acerca da importância da doação de cabelos para confecções de próteses capilares.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - As próteses capilares, confeccionadas a partir das arrecadações do programa instituído por esta lei, também poderão ser destinadas à rede de hospitais e Unidades de Saúde localizados no Município de Barra Mansa. A responsabilidade legal do servidor por outra pessoa decorre de parentesco, adoção, tutela, curatela ou outra modalidade de relacionamento prevista na legislação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Revogadas as disposições em contrário, esta lei entra em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 27 DE DEZEMBRO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.060, de 27 de dezembro de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06057",
+   "short": "Lei 6057/2024",
+   "title": "Lei nº 6.057, de 27 de dezembro de 2024",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5258",
+   "first_law": "lei-2024-06057",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-27",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2024/5258/lei_no_____6.057_de__27_de_dezembro_de__2024.pdf",
+     "sha256": "088f83cb02f00e0dd6bdb093c1a0c858fe144bd0ac0eb56309a6487b323ad6fd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.057, DE 27 DE DEZEMBRO DE 2024.\nEmenta: Dispõe sobre a criação do Projeto Empresa Amiga do CRAS (Centro de Referência de Assistência Social) e do CREAS (Centro de Referência Especializado de Assistência Social) no município de Barra Mansa.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica criado, no âmbito do município de Barra Mansa, o Projeto Empresa Amiga do CRAS (Centro de Referência de Assistência Social) e do CREAS (Centro de Referência Especializado de Assistência Social) no município de Barra Mansa.\nParágrafo único - Todas as unidades do CRAS e do CREAS poderão ser atendidas por este projeto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - A participação de empresas se dará por meio de doação de materiais, obras, reparos, conservação, manutenção e ampliação das unidades do CRAS e do CREAS do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - Cabe à Secretaria Municipal de Assistência Social de Direitos Humanos de Barra Mansa a aprovação das parcerias.\nbenefícios:\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - As entidades e empresas terão, em contrapartida, como\nI - Publicidade a ser fixada no CRAS ou CREAS;\nII - Publicidade em eventos dos CRAS e CREAS e da Secretaria Municipal de Assistência Social e Direitos Humanos de Barra Mansa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° - Esta Lei será regulamentada através de ato do Chefe do Poder Executivo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° - Esta Lei entra em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA , 27 DE DEZEMBRO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.057, de 27 de dezembro de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06056",
+   "short": "Lei 6056/2024",
+   "title": "Lei nº 6.056, de 27 de dezembro de 2024",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5259",
+   "first_law": "lei-2024-06056",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-27",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2024/5259/lei_no_____6.056_de__27_de_dezembro_de__2024.pdf",
+     "sha256": "18d9ca427580788b2263d3e745fcfc3e38f673aefece9e4f8ce8536a9c9f1780",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.056, DE 27 DE DEZEMBRO DE 2024.\nEmenta: Institui o Programa Desperdício Zero e o Selo Estabelecimento Contra o Desperdício.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica instituído o Programa Desperdício Zero e o Selo Estabelecimento Contra o Desperdício. Parágrafo único - São objetivos do Programa Desperdício Zero:\nI - estimular a redução do desperdício de alimentos em estabelecimentos dedicados à produção e ao fornecimento de alimentos;\nII - diminuir a produção de resíduos sólidos orgânicos;\nIII - contribuir para o combate à fome e à insegurança alimentar no Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - Poderá aderir ao Programa Desperdício Zero, o estabelecimento dedicado à produção e ao fornecimento de alimento, que doar excedente não comercializado e ainda próprio para o consumo humano, nos termos da Lei Federal n° 14.016, de 23 de junho de 2020, e de critérios específicos previstos em regulamento.\n§ 1° - O alimento excedente a que se refere o caput deste artigo compreende o alimento in natura, o alimento industrializado e a refeição pronta para o consumo.\n§ 2° - O disposto no caput deste artigo abrange empresa, supermercado, sacolão, cooperativa, restaurante, lanchonete e demais estabelecimentos que forneçam alimento preparado pronto para o consumo de trabalhador, empregado, colaborador, parceiro e cliente em geral.\n§ 3° - A doação de que trata o caput deste artigo poderá ser feita:\nI - diretamente;\nII - em colaboração com o poder público, por meio do Programa Banco de Alimentos, nos termos do Decreto n° 17.885, de 24 de fevereiro de 2022;\nIII - por intermédio de entidades beneficentes de assistência social, certificadas na forma da lei.\n§ 4° - A doação de que trata o caput deste artigo será realizada de modo gratuito, sem a incidência de qualquer encargo que a torne onerosa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - A doação realizada no âmbito do Programa Desperdício Zero será destinada a pessoa, família ou grupo em situação de vulnerabilidade social ou de insegurança alimentar e nutricional.\nParágrafo único - No caso de excedente impróprio ao consumo humano, o estabelecimento poderá realizar doação para fins de:\nI - consumo animal, direto ou após processamento, caso esteja em condições apropriadas para esse fim, conforme determinações legais aplicáveis;\nII - compostagem ou transformação em adubo orgânico.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - O estabelecimento que aderir ao Programa Desperdício Zero poderá receber o Selo Estabelecimento Contra o Desperdício, mediante cumprimento de requisitos a serem definidos em regulamento.\n§ 1° - O Selo Estabelecimento Contra o Desperdício tem como objetivo fomentar a doação de excedentes de alimentos, contribuindo para a redução do desperdício.\n§ 2° - O estabelecimento que receber o selo de que trata este artigo poderá utilizá-lo em seus produtos, material publicitário e logomarca.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° - Aplica-se a esta lei o disposto nos arts. 3° e 4° da Lei Federal n° 14.016/20.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° - Esta lei entrará em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 27 DE DEZEMBRO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.056, de 27 de dezembro de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06055",
+   "short": "Lei 6055/2024",
+   "title": "Lei nº 6.055, de 27 de dezembro de 2024",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5260",
+   "first_law": "lei-2024-06055",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-27",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2024/5260/lei_no_____6.055_de__27_de_dezembro_de__2024.pdf",
+     "sha256": "d72e4e68a88f23c50e939d4dee181fecf405e90e54b830dafa611c7e5bdddb47",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.055, DE 27 DE DEZEMBRO DE 2024.\nEmenta: Estabelece a capacitação em língua Brasileira de Sinais-Libras- como critério de desempate para concursos públicos e processos seletivos simplificados no âmbito do Município de Barra Mansa.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Os editais de concursos públicos e processos seletivos simplificados promovidos pela administração municipal contemplarão como critério de desempate sem prejuízo de outros, a capacitação em Língua Brasileira de Sinais - LIBRAS.\n§1º- Este critério deve ser incluído apenas em provas para cargos que prestem atendimento ao público.\n§ 2º - A capacitação será comprovada pela apresentação de certificado de proficiência, em conformidade com a legislação federal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta lei não restringe a adoção de outros critérios que poderão ser admitidos pela Comissão Organizadora do Concurso\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Revogada as disposições em contrario, esta Lei entra em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 27 DE DEZEMBRO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.055, de 27 de dezembro de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06054",
+   "short": "Lei 6054/2024",
+   "title": "Lei nº 6.054, de 27 de dezembro de 2024",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/5261",
+   "first_law": "lei-2024-06054",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-27",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2024/5261/lei_no_____6.054_de__27_de_dezembro_de__2024.pdf",
+     "sha256": "1fcc11af2d8761dc83596bb2a1777bdd59b6a537032d9e77b3af2470f999f1ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.054, DE 27 DE DEZEMBRO DE 2024.\nEmenta - Torna obrigatória a prestação de socorro aos animais atropelados pelo atropelador no âmbito do Município de Barra Mansa, na forma que menciona.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Todo motorista, motociclista e ciclista que atropelar qualquer animal nas vias públicas no Município de Barra Mansa será obrigado a prestar socorro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O não cumprimento desta Lei acarretará multa ao motorista, motociclista ou ciclista infrator.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A fiscalização e a aplicação de multas serão de responsabilidade de órgãos municipais, determinados pelo Poder Executivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O disposto nesta lei não exclui, ao infrator, a aplicação de outros diplomas legais, como as sanções previstas no art. 32 da Lei nº 9.605, de 12 de fevereiro de 1998 e outras normas correlatas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Fica autorizado o Município de Barra Mansa a promover convênios com órgãos estaduais e federais para a melhor fiscalização e a aplicação de multas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - O Poder Executivo regulamentará esta Lei no prazo de sessenta dias a contar da publicação.\nParágrafo único - Na regulamentação da presente Lei, constará obrigatoriamente:\nI - valor de referência da multa;\nII - o órgão responsável pela fiscalização e aplicação das sanções; e\nIII - formas e prazos para recurso administrativo;\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta Lei entra em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 27 DE DEZEMBRO DE 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.054, de 27 de dezembro de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
