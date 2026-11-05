@@ -1,0 +1,283 @@
+{
+ "country": {
+  "code": "BR-RJ-BARRA-MANSA",
+  "name": "Barra Mansa",
+  "slug": "brazil-barra-mansa-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Barra Mansa (SAPL)",
+   "email": "sapl@barramansa.rj.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Barra Mansa, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.barramansa.rj.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Barra Mansa, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Barra Mansa, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.barramansa.rj.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "3 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2020-04861": {
+   "label": "Lei nº 4.861, de 3 de setembro de 2020",
+   "title": "Cria o Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 e o Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no município de Barra Mansa.",
+   "kind": "law",
+   "enacted": "2020-09-03",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/4207",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-04860": {
+   "label": "Lei nº 4.860, de 1 de setembro de 2020",
+   "title": "Proíbe as empresas de transporte ferroviário que cortam o município de Barra Mansa de realizarem obras de manutenção e/ou melhorias nas passagens de nível, nos casos que especifica.",
+   "kind": "law",
+   "enacted": "2020-09-01",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/4206",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-04859": {
+   "label": "Lei nº 4.859, de 1 de setembro de 2020",
+   "title": "Reconhece a prática de atividade física e do exercício físico como essenciais para a população barra-mansense em tempos de crise ocasionais por moléstias contagiosas ou catástrofes naturais.",
+   "kind": "law",
+   "enacted": "2020-09-01",
+   "published": null,
+   "url": "https://sapl.barramansa.rj.leg.br/norma/4204",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2020-04861",
+   "short": "Lei 4861/2020",
+   "title": "Lei nº 4.861, de 3 de setembro de 2020",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/4207",
+   "first_law": "lei-2020-04861",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-09-03",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2020/4207/lei-4861-20.pdf",
+     "sha256": "49e97f5d464105d0ca04a37f77018b3fbc40341656b3b5b33e4939c6342d2030",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.861 DE 03 DE SETEMBRO DE 2020.\nEmenta: Cria o Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 e o Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa.\n"
+      },
+      "art-0001": {
+       "label": "Art.1o",
+       "kind": "article",
+       "text": "Art.1o - Ficam criados o Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa e o Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa.\nParágrafo Único - A duração do Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa e o Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa, será de 24(vinte e quatro) meses, podendo ser prorrogada por igual período, caso seja avaliada no âmbito do Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 a necessidade de prorrogação das ações.\n"
+      },
+      "art-0002": {
+       "label": "Art.2o",
+       "kind": "article",
+       "text": "Art.2o - O Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa terá por objetivos gerais:\nI - Ser utilizado nas ações de prevenção em saúde pública e enfrentamento a pandemia de COVID-19;\nII - Ser utilizado para reduzir os impactos sociais e econômicos causados pela pandemia de COVID-19;\nIII - Ser utilizado no fomento de estudos, projetos e/ou programas que possam mitigar os efeitos causados pela pandemia de COVID-19.\n"
+      },
+      "art-0003": {
+       "label": "Art.3o",
+       "kind": "article",
+       "text": "Art.3o - O Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa terá por objetivos específicos:\nI - Captar recursos financeiros, técnicos e operacionais que possam auxiliar os diversos órgãos municipais, estaduais e/ou federais no âmbito do Município de Barra Mansa, para o planejamento e execução de ações de enfrentamento da \"pandemia de COVID-19\" e as suas consequências socioeconômicas;\nII - Captar recursos financeiros, técnicos e operacionais que possam auxiliar a Sociedade Civil Organizada (Associações Empresariais, Comerciais, Representatividades de Segmentos da Sociedade Civil) que atuem no Município de Barra Mansa, para o planejamento e execução de ações de enfrentamento da \"pandemia de COVID-19\" e as suas consequências socioeconômicas;\n"
+      },
+      "art-0004": {
+       "label": "Art.4o",
+       "kind": "article",
+       "text": "Art.4o - O Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa será gerido pelo Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19.\n"
+      },
+      "art-0005": {
+       "label": "Art.5o",
+       "kind": "article",
+       "text": "Art.5o - Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa terá por objetivos gerais:\nI - Gerir o Fundo Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19;\nII - Determinar em consonância com os arts. 2º e 3º e seus respectivos incisos, a aplicação dos recursos financeiros do Fundo;\nIII - Conceber, planejar e coordenar a Política Municipal de Combate e enfrentamento a Pandemia de COVID-19 e as suas consequências Socioeconômicas;\nIV - Promover a integração da Política Municipal de Combate e Enfrentamento a Pandemia de COVID-19 e as suas consequências socioeconômicas, com as políticas nacional e estadual;\nV - Articular ações em parceria com os órgãos federais e estaduais que tenham atuação direta no Combate e Enfrentamento a Pandemia de COVID-19.\n"
+      },
+      "art-0006": {
+       "label": "Art.6º",
+       "kind": "article",
+       "text": "Art.6º - O Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa terá por objetivos específicos:\nI - Discutir, elaborar e aprovar a Política Municipal de Combate e Enfrentamento a Pandemia de COVID-19 e as suas consequências socioeconômicas;\nII - Discutir, elaborar e aprovar o plano de aplicação de recursos necessários a nível municipal para o Combate e Enfrentamento a Pandemia de COVID-19 e as suas consequências socioeconômicas;\nIII - Garantir a execução de políticas públicas de combate e enfrentamento a Pandemia de COVID-19 e as suas consequências socioeconômicas;\n"
+      },
+      "art-0007": {
+       "label": "Art.7º",
+       "kind": "article",
+       "text": "Art.7º - O Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa terá como metas:\nI - Garantir a plena aplicação dos recursos financeiros, técnicos e operacionais disponível ao Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa;\nII - Mitigar ao máximo possível os impactos de saúde pública, os impactos sociais e econômicos da Pandemia de COVID-19 junto à população Barramansense.\n"
+      },
+      "art-0008": {
+       "label": "Art.8º",
+       "kind": "article",
+       "text": "Art.8º - O Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa será composto da seguinte forma:\nI - Um representante da Secretaria Municipal de Saúde;\nII - Um representante da Secretaria Municipal de Assistência Social;\nIII - Um representante da Secretaria Municipal de Desenvolvimento Econômico;\nIV - Um vereador, representando a Câmara Municipal de Barra Mansa;\nV - Um representante da ACIAP;\nVI - Um representante da CDL;\nVII - Um representante do CODEC-BM;\nVIII - Um representante do SICOMÉRCIO;\nIX - Um representante do Sindicato Rural;\nX - Um representante de Associação de Moradores de Barra Mansa;\nXI - Um representante da sociedade médica.\n§1º - Cada segmento, entidade ou órgão indicará um membro titular e um suplente para representá-lo no Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19.\n§2º - O mandato do membro do Conselho será de dois anos, podendo haver recondução;\n§3º - Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 será presidido por 01(um) dos seus membros, escolhido por maioria simples no ato da instalação do Conselho;\n§4º - Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 contará com 01(um) Secretário-Executivo, a ser representado por um dos seus membros, escolhido por maioria simples no ato da instalação do Conselho;\n§5º - Na falta de seu presidente o Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 será substituído pelo 1º vice-presidente ou 2º vice-presidente, que também serão escolhidos por maioria simples no ato da instalação do Conselho;\n§6º - Na falta de seu secretário-executivo o Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 será substituído pelo 2º secretário-executivo que também serão escolhidos por maioria simples no ato da instalação do Conselho\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Constituirão recursos para o Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa:\nI - Recursos a serem destinados pela Câmara Municipal, a partir de devolução de sobra de caixa;\nII - Alienação de outros bens da Administração Direta;\nIII - Remuneração de depósitos bancários dos recursos ordinários do Poder Executivo;\nIV - Doações, auxílios, subvenções e outras contribuições de pessoas físicas e/ou jurídicas, bem como de entidades e organizações públicas e/ou privadas, nacionais e/ou estrangeiras;\nV - Recursos advindos da alienação de bens incorporados ao patrimônio municipal oriundo de herança jacente;\nVI - Outras receitas que venhas a ser legalmente destinadas;\nVII - Transferências de recursos provenientes do orçamento municipal.\n"
+      },
+      "art-0010": {
+       "label": "Art.10",
+       "kind": "article",
+       "text": "Art.10 - As aplicações financeiras do Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa destinam-se:\nI - Ao combate e ao enfrentamento da pandemia de COVID-19 do ponto de vista da saúde pública;\nII - A promoção de ações que possibilitem a manutenção dos empregos nos diversos segmentos empresariais que atuem no âmbito do Município de Barra Mansa;\nIII - A possibilitar aos profissionais autônomos e aos microempreendedores o acesso a políticas públicas de crédito e fomento aos seus negócios;\nIV - A garantir a população mais carente o acesso a políticas públicas de distribuição de renda e o acesso a serviços essenciais.\n"
+      },
+      "art-0011": {
+       "label": "Art.11",
+       "kind": "article",
+       "text": "Art.11 - As ações do Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa e do Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 devem ser complementares e convergentes as ações já adotadas no âmbito das Secretarias Municipais de Saúde e Assistência Social, não devendo em hipótese alguma suprimir, retardar e/ou anular quaisquer ações em andamento e/ou planejadas.\n"
+      },
+      "art-0012": {
+       "label": "Art.12",
+       "kind": "article",
+       "text": "Art.12 - As prestações de contas referentes às despesas realizadas, diretamente e indiretamente, observarão a legislação vigente.\n"
+      },
+      "art-0013": {
+       "label": "Art.13",
+       "kind": "article",
+       "text": "Art.13 - As receitas, a alocação dos recursos orçamentários e as despesas administradas pelo Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19, serão divulgadas no site da Prefeitura Municipal de Barra Mansa.\nI - As receitas que menciona o art.13 e recursos referentes a esta lei não poderão estar vinculadas diretamente ao caixa das instituições que menciona o art.8º em seus incisos V, VI, VII, VIII, IX, X e XI.\nParágrafo Único - Poderão ser firmados convênios com a União (Governo Federal), Governo Estadual, Empresas Públicas, Autarquias, Fundações, Organizações Sociais, Iniciativa Privada, bem como, com outros Municípios e/ou Consórcios Públicos, para obtenção de recursos necessários ao cumprimento desta Lei.\n"
+      },
+      "art-0014": {
+       "label": "Art.14",
+       "kind": "article",
+       "text": "Art.14 - Fica o Poder Executivo Municipal, no prazo de 30(trinta) dias, obrigado a instalar e dar posse aos membros do Conselho Municipal de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19, bem como buscar junto a Receita Federal a criação pessoa jurídica do Fundo Especial de Combate e Enfrentamento das Consequências Socioeconômicas da Pandemia de COVID-19 no Município de Barra Mansa.\n"
+      },
+      "art-0015": {
+       "label": "Art.15",
+       "kind": "article",
+       "text": "Art.15 - Revogadas as disposições em contrário, esta lei entra em vigor na data de sua publicação.\nCÂMARA MUNICIPAL DE BARRA MANSA, 03 DE SETEMBRO DE 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.861, de 3 de setembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-04860",
+   "short": "Lei 4860/2020",
+   "title": "Lei nº 4.860, de 1 de setembro de 2020",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/4206",
+   "first_law": "lei-2020-04860",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-09-01",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2020/4206/lei-4860-20.pdf",
+     "sha256": "576c33d2109c32097afa627cb22749538d4563bf8c5a21da4e3f4e5379e1304f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.860 DE 01 DE SETEMBRO DE 2020.\nEmenta: Proíbe As Empresas De Transporte Ferroviário Que Cortam O Município De Barra Mansa Realizarem Obras De Manutenção E/Ou Melhorias As Passagens De Nível, Nos Casos Que Especifica\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Ficam as empresas de transporte ferroviário que cortam o município de Barra Mansa, proibidas de realizar quaisquer obras de manutenção e/ou melhorias que impeçam totalmente o tráfego de veículos automotores e pedestres em todas as passagens de nível no âmbito deste município, nas seguintes condições:\nI - em dias úteis, das 06:00h (seis horas) às 20:00h (vinte horas) e\nII - em dias de feriados municipais, das 06:00h (seis horas) às 20:00h (vinte horas).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Ficam as empresas em questão autorizadas a realizar as referidas obras em qualquer dia e horário, desde que para isso, pelo menos metade da passagem de nível onde o serviço for realizado esteja livre para o tráfego de veículos automotores e pedestres, observando os seguintes critérios:\nI - que seja providenciada sinalização adequada nas proximidades, a fim de evitar acidentes envolvendo terceiros e\nII - que haja uma ampla divulgação através dos meios de comunicação local (TV, rádios, jornais etc.), num prazo mínimo de 01 (uma) semana, antes do início de tais obras.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Nos finais de semana (sábados e domingos) e demais feriados estaduais e federais, tais obras poderão ser realizadas somente após o devido consentimento do órgão competente do poder executivo municipal, sendo, contudo necessário um comunicado formal prévio de no mínimo de 15 (quinze) dias antes da data desejada para o início de tais serviços.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - No caso da execução de eventuais obras de manutenção e/ou melhorias realizadas por qualquer uma das empresas ferroviárias que cortam este município, ficam as mesmas responsáveis pela devida e adequada sinalização nas proximidades, bem como por uma ampla divulgação através dos meios de comunicação local (TV, rádios, jornais etc.),f num prazo mínimo de 01 (uma) semana, antes do início de tais obras.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Em casos extraordinários, como os de acidentes, por exemplo, tais obras ou ações emergenciais poderão ser realizadas a qualquer dia e horário, desde que comunicadas imediatamente ao poder público municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Ainda nos casos extraordinários, a empresa que fará tais obras deverá providenciar a devida e adequada sinalização nas proximidades, solicitando, também o apoio da Guarda Municipal local.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCÂMARA MUNICIPAL DE BARRA MANSA, 01 DE SETEMBRO DE 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.860, de 1 de setembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-04859",
+   "short": "Lei 4859/2020",
+   "title": "Lei nº 4.859, de 1 de setembro de 2020",
+   "url": "https://sapl.barramansa.rj.leg.br/norma/4204",
+   "first_law": "lei-2020-04859",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-09-01",
+     "source_url": "https://sapl.barramansa.rj.leg.br/media/sapl/public/normajuridica/2020/4204/lei-4859-20.pdf",
+     "sha256": "14e481de88b55324df53dbd6de33b6f892f47d8ae1bfbfbf85eb6e0de1d4fd31",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.859 ,DE 01 DE SETEMBRO DE 2020 .\nEmenda: Reconhece a prática de atividade física e do exercício físico como essenciais para a população barra-mansense em tempos de crise ocasionais por moléstias contagiosas ou catástrofe naturais.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica reconhecida a prática de atividade física e do exercício físico como essencial a saúde, para a população barra-mansense, mesmo tempos de crise ocasionais por moléstias contagiosas ou catástrofe naturais\nParagrafo único - Os Órgãos representativos e conselhos de classe deverão ser convidados às reuniões de planejamento que possuam finalidade de impor medidas restritivas de qualquer natureza, bem como aquelas que visem impor medidas de outras naturezas que influenciem na prática de atividade ou exercício físico.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Durante o estado de calamidade pública provocado pelo novo coronavírus - COVID 19, deverão ser observadas as seguintes determinações:\nI - afastamento mínimo de UM (01) metro e meio entre as pessoas;\nII - o espaço físico, quando fechado, será limitado alotação máxima de pessoas possíveis, com afastamento mínimo de Um (01) metro e meio entre elas;\nIII - quando houver utilização de equipamento e espaço de uso comum, estes deverão ser permanentemente higienizados, de modo que as pessoas diversas não utilizem o mesmo equipamento sem higienização;\nIV - caso haja necessidade de comunicação entre profissionais ou com demais pessoas, deverá ser assegurado o competente equipamento de proteção individual que coíba contágio;\nV - fica proibida a pratica de atividade física que necessite de contato físico entre pessoas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A aplicação da autoridade deverá seguir as normas sanitárias e de saúde dos órgãos oficiais de saúde.\n§ 1º - O dispositivo do caput do art. 3º aplica-se somente para a produção de conteúdo virtual quando trata-se de estabelecimento físico fechado por determinação dos órgãos oficiais competentes .\n§ 2º - O disposto no caput do Art. 3º, quanto às demais pessoas não desenvolvedoras da atividade econômica, ficam condicionado às determinações restritivas realizadas pelos órgãos oficiais competentes para produção de seus efeitos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Havendo imposição de medidas restritivas aos prestadores de serviços de atividade físicas, deve ser assegurado a funcionamento parcisl para a produção de conteúdo virtual, por quanto faz-se necessária adaptação da atividade desenvolvida como forma de preservação das relações trabalhistas e condição de saúde do cidadão barra-mansense .\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O Poder Executivo regulamentará está Lei, no que couber, no prazo de 30 dias, contados da data de sua publicação..\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta Lei entrará em vigor na data de sua publicação, revogada as disposições em contrário.\nCÂMARA MUNICIPAL DE BARRA MANSA, 03 DE SETEMBRO DE 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.859, de 1 de setembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
