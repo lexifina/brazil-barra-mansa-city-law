@@ -1,0 +1,21 @@
+{
+ "corpus": "br/rio-de-janeiro/barra-mansa/acts",
+ "path": "brazil/rio-de-janeiro/barra-mansa/acts",
+ "acts": 29,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Barra Mansa (SAPL)",
+ "name": "Barra Mansa",
+ "code": "BR-RJ-BARRA-MANSA",
+ "language": "pt",
+ "coverage": "29 acts, 60 dated versions from 1990-04-05 to 2026-09-03",
+ "history": "in-force",
+ "history_from": "1990-04-05",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Câmara Municipal de Barra Mansa (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
